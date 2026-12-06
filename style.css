@@ -1,0 +1,398 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #191d19;
+    color: #302515;
+    font-family: "Inter", sans-serif;
+    padding: 0 3%;
+}
+
+
+.navbar {
+    min-height: 58px;
+    border: 1px solid #bdb8a7;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding: 4px;
+}
+
+.navbar a {
+    color: #f4f0e6;
+    text-decoration: none;
+    font-size: 14px;
+    text-align: center;
+    border: 1px solid #aaa99b;
+    border-radius: 30px;
+    padding: 14px 28px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #dcd2bd;
+    color: #29251c;
+    transform: translateY(-2px);
+}
+
+.navbar .logo {
+    background-color: #302f23;
+    flex: 1;
+}
+
+.navigation {
+    display: flex;
+    gap: 4px;
+}
+
+.contact-button {
+    margin-left: auto;
+}
+
+.page-grid {
+    display: grid;
+    grid-template-columns: 1fr 2.1fr;
+    gap: 10px;
+    min-height: calc(100vh - 70px);
+}
+
+/* Common card style */
+.card {
+    border-radius: 30px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.left-card {
+    background-color: #e4d8c2;
+}
+
+.right-grid {
+    display: grid;
+    grid-template-rows: 0.83fr 1.17fr;
+    gap: 10px;
+    min-width: 0;
+}
+
+.card-content {
+    padding: 30px 16px 20px;
+}
+
+.tag {
+    display: inline-block;
+    border: 1px solid #514633;
+    border-radius: 20px;
+    padding: 2px 8px;
+    font-size: 15px;
+    line-height: 1;
+}
+
+h1, h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: bold;
+}
+
+.left-card h1 {
+    font-size: clamp(22px, 2vw, 36px);
+    margin: 28px 0 32px;
+}
+
+.street-image {
+    width: 100%;
+    height: 65vh;
+    min-height: 300px;
+    max-height: 650px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.bread-card {
+    background-color: #999477;
+}
+
+.bread-content {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: start;
+    gap: 25px;
+    padding: 30px;
+}
+
+.bread-text h2 {
+    font-size: clamp(22px, 2vw, 36px);
+    margin: 28px 0;
+}
+
+.bread-text p,
+.portrait-content p,
+.vintage-content p {
+    font-size: 14px;
+    line-height: 1.45;
+    font-weight: 500;
+}
+
+.bread-content img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    min-height: 0;
+}
+
+.portrait-card {
+    background-color: #a9785f;
+}
+
+.portrait-content {
+    padding: 15px;
+}
+
+.portrait-content > img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.portrait-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 24px 0;
+}
+
+.portrait-title h2 {
+    font-size: clamp(32px, 3.4vw, 58px);
+}
+
+.dots {
+    font-size: 25px;
+    letter-spacing: -5px;
+}
+
+.vintage-card {
+    background-color: #c0b19b;
+}
+
+.vintage-content {
+    padding: 30px;
+}
+
+.vintage-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.vintage-top img {
+    width: 78px;
+    height: 78px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.vintage-content h2 {
+    font-size: clamp(25px, 2.5vw, 40px);
+    margin: 30px 0;
+}
+
+.vintage-info {
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid #302515;
+    border-bottom: 5px double #302515;
+    padding: 12px 0;
+    margin-top: 45px;
+    font-size: 13px;
+}
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    border-top: 1px solid rgba(48, 37, 21, 0.25);
+    color: #302515;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.card-footer:hover {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.arrow {
+    font-size: 22px;
+    transition: transform 0.3s ease;
+}
+
+.card-footer:hover .arrow {
+    transform: translateX(7px);
+}
+
+.card img {
+    transition: transform 0.4s ease;
+}
+
+.card img:hover {
+    transform: scale(1.025);
+}
+
+@media (max-width: 900px) {
+    body {
+        padding: 0 2%;
+    }
+
+    .page-grid {
+        grid-template-columns: 1fr 1.5fr;
+    }
+
+    .bread-content {
+        grid-template-columns: 1fr;
+    }
+
+    .bread-content img {
+        height: 180px;
+    }
+
+    .street-image {
+        height: 55vh;
+    }
+
+    .vintage-content {
+        padding: 20px;
+    }
+
+    .vintage-top img {
+        width: 58px;
+        height: 58px;
+    }
+
+    .vintage-info {
+        margin-top: 25px;
+    }
+
+    .navbar a {
+        padding: 12px 15px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 10px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        border-radius: 20px;
+        padding: 8px;
+    }
+
+    .navbar .logo {
+        flex-basis: 100%;
+    }
+
+    .navigation {
+        order: 2;
+        width: 100%;
+    }
+
+    .navigation a {
+        flex: 1;
+    }
+
+    .contact-button {
+        display: none;
+    }
+
+    .page-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .street-image {
+        height: 430px;
+        min-height: 0;
+    }
+
+    .right-grid {
+        grid-template-rows: auto auto;
+    }
+
+    .bread-content {
+        grid-template-columns: 1fr;
+        padding: 22px;
+    }
+
+    .bread-content img {
+        height: 220px;
+    }
+
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portrait-content > img {
+        height: 220px;
+    }
+
+    .portrait-title h2 {
+        font-size: 42px;
+    }
+
+    .vintage-content {
+        padding: 22px;
+    }
+
+    .vintage-content h2 {
+        font-size: 32px;
+    }
+
+    .card-footer {
+        padding: 17px 22px;
+    }
+}
+
+@media (max-width: 380px) {
+    .navigation a {
+        padding: 10px 5px;
+        font-size: 10px;
+    }
+
+    .tag {
+        font-size: 12px;
+    }
+
+    .street-image {
+        height: 350px;
+    }
+
+    .bread-text p,
+    .portrait-content p,
+    .vintage-content p {
+        font-size: 12px;
+    }
+}
